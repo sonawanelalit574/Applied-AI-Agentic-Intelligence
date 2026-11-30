@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahayak AI — Welfare Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="/"><span class="brandmark">S</span><span>SAHAYAK <small>AI PUBLIC SERVICE COPILOT</small></span></a><div class="topright"><span class="live"><i></i> Multi-agent system</span><button id="theme" class="iconbtn" aria-label="Toggle theme">◐</button></div></header>
+<main>
+<section class="hero"><div><div class="eyebrow">APPLIED AI · AGENTIC INTELLIGENCE</div><h1>Public services,<br><em>made accessible.</em></h1><p>Tell us about your situation. Sahayak coordinates specialized AI agents to discover relevant welfare schemes, explain missing information and build your next-step plan.</p><div class="pills"><span>✦ Explainable reasoning</span><span>⌁ Multilingual-ready</span><span>◈ Citizen-first</span></div></div><div class="heroart"><div class="orbit o1"></div><div class="orbit o2"></div><div class="core">S<span>AI</span></div><div class="node n1">Profile</div><div class="node n2">Reason</div><div class="node n3">Verify</div><div class="node n4">Plan</div></div></section>
+<section class="workspace">
+<div class="panel intake"><div class="sectionhead"><div><div class="eyebrow">01 / YOUR SITUATION</div><h2>How can we help?</h2></div><span class="step">Citizen intake</span></div>
+<p class="muted">Describe your household, age, income, location and needs in your own words. Do not enter Aadhaar numbers, OTPs or bank credentials.</p>
+<textarea id="message" placeholder="Example: I am a 45-year-old farmer living in a village. My annual family income is around ₹1.5 lakh. I do not have a pucca house and I have a bank account."></textarea>
+<div class="examples"><button data-example="I am a 45-year-old farmer living in a village. My annual family income is around ₹1.5 lakh. I do not have a pucca house and I have a bank account.">Farmer household</button><button data-example="I am a 68-year-old widow. My family is BPL and I live in a village. I have a bank account.">Senior citizen</button><button data-example="I am a woman, pregnant, living in a rural area. I do not have an LPG connection.">Maternity support</button></div>
+<div class="actions"><button id="analyze" class="primary">Analyze my situation <span>→</span></button><button id="reset" class="secondary">Reset</button><span id="status" class="status"></span></div>
+</div>
+<div class="panel how"><div class="eyebrow">02 / AGENT WORKFLOW</div><h2>One coordinated team</h2><div class="agentlist" id="agentlist"><div class="agent"><b>01</b><span><strong>Profile Intelligence</strong><small>Understands your situation</small></span><i>○</i></div><div class="agent"><b>02</b><span><strong>Eligibility Reasoner</strong><small>Evaluates scheme criteria</small></span><i>○</i></div><div class="agent"><b>03</b><span><strong>Clarification Agent</strong><small>Finds missing information</small></span><i>○</i></div><div class="agent"><b>04</b><span><strong>Document Readiness</strong><small>Builds a document checklist</small></span><i>○</i></div><div class="agent"><b>05</b><span><strong>Action Planner</strong><small>Creates next steps</small></span><i>○</i></div><div class="agent"><b>06</b><span><strong>Safety & Verification</strong><small>Explains limitations</small></span><i>○</i></div></div></div>
+</section>
+<section id="results" class="results hidden">
+<div class="resulttop"><div><div class="eyebrow">03 / YOUR PERSONALIZED REPORT</div><h2>Welfare intelligence report</h2><p class="muted">A transparent starting point — not an official eligibility decision.</p></div><button id="print" class="secondary">Print report ↗</button></div>
+<div class="stats" id="stats"></div>
+<div class="resultgrid"><div class="panel"><div class="sectionhead"><h3>Scheme discovery</h3><span class="step">Rule-based assessment</span></div><div id="matches"></div></div><div class="rightcol"><div class="panel"><h3>Complete your profile</h3><p class="muted small">Answer these questions to improve the assessment.</p><div id="questions"></div><button id="reanalyze" class="primary full">Re-analyze profile →</button></div><div class="panel"><h3>Document checklist</h3><div id="documents"></div></div></div></div>
+<div class="resultgrid lower"><div class="panel"><h3>Your action roadmap</h3><div id="plan" class="plan"></div></div><div class="panel"><h3>Agent execution trace</h3><div id="trace" class="trace"></div></div></div>
+<div class="panel safety"><h3>Important verification notes</h3><ul id="safety"></ul></div>
+</section>
+<footer>SAHAYAK AI · A responsible public-service AI prototype <span>Always verify current rules with official government sources.</span></footer>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
